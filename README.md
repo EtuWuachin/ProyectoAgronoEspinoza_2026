@@ -1,6 +1,6 @@
-# Sistema de gestión agrícola — Agronomía Celso Espinoza
+# Sistema de gestión agrícola
 
-Aplicación web para registrar y consultar información operativa de Agronomía Celso Espinoza, negocio ubicado en Chota, Cajamarca. Gestiona productos, inventario, proveedores, recursos, personal, pagos, reportes y administración, reuniendo estos registros en una interfaz MVC. El alcance fue validado con el propietario durante el desarrollo.
+Aplicación web para registrar y consultar información de un negocio agrícola en Chota, Cajamarca. Gestiona productos, inventario, proveedores, recursos, personal, pagos, reportes y administración, reuniendo estos registros en una interfaz MVC. El alcance funcional fue validado durante el desarrollo.
 
 **Aplicación desplegada:** [Railway](https://proyectoagronoespinoza2026-production-c3289096.up.railway.app) · **Repositorio:** [GitHub](https://github.com/EtuWuachin/ProyectoAgronoEspinoza_2026)
 
@@ -194,9 +194,9 @@ La aplicación requiere una cadena de conexión MySQL para ejecutarse dentro del
 
 ## Uso de inteligencia artificial
 
-El único uso de IA con registro verificable fue el apoyo al análisis y diseño de accesibilidad tomando WCAG 2.2 AA como referencia. La implementación se realizó con componentes propios en Razor, CSS y JavaScript, sin UserWay, y fue revisada y probada por el equipo.
+Se usó IA como apoyo en la estructuración del proyecto, el análisis de requerimientos, el diseño, el desarrollo, las pruebas y la accesibilidad. Solo los prompts de accesibilidad quedaron registrados textualmente; los demás se reconstruyeron a partir del trabajo realizado.
 
-Para requerimientos, estructuración del proyecto, diseño general, desarrollo y pruebas no hubo registro formal de prompts; esas etapas se documentan como trabajo directo del equipo. No se atribuyen a IA tareas de esas etapas sin evidencia.
+En accesibilidad, la IA apoyó el análisis y diseño tomando WCAG 2.2 AA como referencia. La implementación se realizó con componentes propios en Razor, CSS y JavaScript, sin UserWay, y fue revisada y probada por el equipo.
 
 ## Limitaciones y mejoras futuras
 
@@ -223,4 +223,4 @@ Integrantes (orden alfabético):
 
 ---
 
-> Sistema web de gestión agrícola para Agronomía Celso Espinoza, en Chota, Cajamarca. Reúne en una sola aplicación la administración de productos, inventario, recursos, proveedores, personal, pagos y reportes, con acceso organizado según los roles de Administrador y Trabajador.
+> Sistema web de gestión agrícola para un negocio agrícola en Chota, Cajamarca. Reúne en una sola aplicación la administración de productos, inventario, recursos, proveedores, personal, pagos y reportes, con acceso organizado según los roles de Administrador y Trabajador.
